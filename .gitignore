@@ -122,6 +122,7 @@ app
 # Virtual env
 .venv 
 .env
+.env.local.sh
 
 # Ini files for development
 development.ini
